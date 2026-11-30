@@ -548,6 +548,42 @@ async fn get_video_details_music(rp: RustyPipe) {
 
 #[rstest]
 #[tokio::test]
+async fn get_video_details_collab(rp: RustyPipe) {
+    let details = rp.query().video_details("FrLNl9heUHc").await.unwrap();
+
+    assert_eq!(details.id, "FrLNl9heUHc");
+    assert_eq!(details.name, "Outer Wilds lofi & chill beats ~ 1 hour loop");
+
+    // The first collaborator owns the video
+    assert_eq!(details.channel.id, "UCgQrexnNSHAMbr3VW4iY8rQ");
+    assert_eq!(details.channel.name, "Lofi Cody");
+    assert!(!details.channel.avatar.is_empty(), "no channel avatars");
+    assert_gteo(details.channel.subscriber_count, 1_000, "subscribers");
+
+    let collaborators = details
+        .collaborators
+        .iter()
+        .map(|c| (c.id.as_str(), c.name.as_str()))
+        .collect::<Vec<_>>();
+    assert_eq!(
+        collaborators,
+        [
+            ("UCgQrexnNSHAMbr3VW4iY8rQ", "Lofi Cody"),
+            ("UCBYOkZv9WfAStBMsw4KJ4tQ", "DarkNuck"),
+        ]
+    );
+    assert_eq!(details.collaborators[0], details.channel);
+    for c in &details.collaborators {
+        assert!(!c.avatar.is_empty(), "no avatar for {}", c.name);
+        assert_gteo(c.subscriber_count, 1_000, "collaborator subscribers");
+    }
+
+    let date = details.publish_date.expect("publish_date");
+    assert_eq!(date.date(), date!(2024 - 7 - 22));
+}
+
+#[rstest]
+#[tokio::test]
 async fn get_video_details_ccommons(rp: RustyPipe) {
     let details = rp.query().video_details("0rb9CfOvojk").await.unwrap();
 

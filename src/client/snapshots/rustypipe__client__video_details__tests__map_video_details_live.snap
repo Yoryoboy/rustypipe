@@ -91,6 +91,7 @@ VideoDetails(
     verification: verified,
     subscriber_count: Some(5590000),
   ),
+  collaborators: [],
   view_count: 681,
   like_count: Some(872230),
   publish_date: "[date]",

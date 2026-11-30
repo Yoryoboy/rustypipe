@@ -1,0 +1,1300 @@
+---
+source: src/client/video_details.rs
+expression: map_res.c
+---
+VideoDetails(
+  id: "FrLNl9heUHc",
+  name: "Outer Wilds lofi & chill beats ~ 1 hour loop",
+  description: RichText([
+    Text(
+      text: "I made this album with my friend and fellow artist ",
+    ),
+    YouTube(
+      text: "\u{202a}@DarkNuck\u{202c}",
+      target: Channel(
+        id: "UCBYOkZv9WfAStBMsw4KJ4tQ",
+      ),
+    ),
+    Text(
+      text: " \n\n🎧 Stream this album and more ",
+    ),
+    Web(
+      text: "https://loficody.com",
+      url: "https://loficody.com/",
+    ),
+    Text(
+      text: "\n💬  Join the Lofi Co-mmunity: ",
+    ),
+    Web(
+      text: "Discord: discord",
+      url: "https://discord.gg/vTchtHjJxA",
+    ),
+    Text(
+      text: "\n🎮  Catch me on Twitch: ",
+    ),
+    Web(
+      text: "Twitch: loficody",
+      url: "https://twitch.tv/loficody",
+    ),
+    Text(
+      text: "\n▶\u{fe0f} Subscribe for more videos: ",
+    ),
+    YouTube(
+      text: "@loficody",
+      target: Channel(
+        id: "UCgQrexnNSHAMbr3VW4iY8rQ",
+      ),
+    ),
+    Text(
+      text: "\n\nTracklist:\n",
+    ),
+    YouTube(
+      text: "0:00",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 0,
+      ),
+    ),
+    Text(
+      text: " Outer Wilds Theme\n",
+    ),
+    YouTube(
+      text: "2:41",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 161,
+      ),
+    ),
+    Text(
+      text: " Timber Hearth\n",
+    ),
+    YouTube(
+      text: "5:51",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 351,
+      ),
+    ),
+    Text(
+      text: " Space\n",
+    ),
+    YouTube(
+      text: "8:45",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 525,
+      ),
+    ),
+    Text(
+      text: " Castaways\n",
+    ),
+    YouTube(
+      text: "11:02",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 662,
+      ),
+    ),
+    Text(
+      text: " Morning\n",
+    ),
+    YouTube(
+      text: "12:51",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 771,
+      ),
+    ),
+    Text(
+      text: " The Search\n",
+    ),
+    YouTube(
+      text: "15:16",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 916,
+      ),
+    ),
+    Text(
+      text: " Nomai Ruins\n",
+    ),
+    YouTube(
+      text: "17:08",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1028,
+      ),
+    ),
+    Text(
+      text: " End Times\n",
+    ),
+    YouTube(
+      text: "19:20",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1160,
+      ),
+    ),
+    Text(
+      text: " Travellers\n",
+    ),
+    YouTube(
+      text: "21:41",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1301,
+      ),
+    ),
+    Text(
+      text: " 14.3 Billion Years\n",
+    ),
+    YouTube(
+      text: "24:07",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1447,
+      ),
+    ),
+    Text(
+      text: " Outer Wilds Theme\n",
+    ),
+    YouTube(
+      text: "26:48",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1608,
+      ),
+    ),
+    Text(
+      text: " Timber Hearth\n",
+    ),
+    YouTube(
+      text: "29:58",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1798,
+      ),
+    ),
+    Text(
+      text: " Space\n",
+    ),
+    YouTube(
+      text: "32:52",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 1972,
+      ),
+    ),
+    Text(
+      text: " Castaways\n",
+    ),
+    YouTube(
+      text: "35:09",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2109,
+      ),
+    ),
+    Text(
+      text: " Morning\n",
+    ),
+    YouTube(
+      text: "36:58",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2218,
+      ),
+    ),
+    Text(
+      text: " The Search\n",
+    ),
+    YouTube(
+      text: "39:23",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2363,
+      ),
+    ),
+    Text(
+      text: " Nomai Ruins\n",
+    ),
+    YouTube(
+      text: "41:15",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2475,
+      ),
+    ),
+    Text(
+      text: " End Times\n",
+    ),
+    YouTube(
+      text: "43:27",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2607,
+      ),
+    ),
+    Text(
+      text: " Travellers\n",
+    ),
+    YouTube(
+      text: "45:48",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2748,
+      ),
+    ),
+    Text(
+      text: " 14.3 Billion Years\n",
+    ),
+    YouTube(
+      text: "48:16",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 2896,
+      ),
+    ),
+    Text(
+      text: " Outer Wilds Theme\n",
+    ),
+    YouTube(
+      text: "50:57",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 3057,
+      ),
+    ),
+    Text(
+      text: " Timber Hearth\n",
+    ),
+    YouTube(
+      text: "54:07",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 3247,
+      ),
+    ),
+    Text(
+      text: " Space\n",
+    ),
+    YouTube(
+      text: "57:01",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 3421,
+      ),
+    ),
+    Text(
+      text: " Castaways\n",
+    ),
+    YouTube(
+      text: "59:13",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 3553,
+      ),
+    ),
+    Text(
+      text: " - Nomai Ruins\n",
+    ),
+    YouTube(
+      text: "1:01:05",
+      target: Video(
+        id: "FrLNl9heUHc",
+        start_time: 3665,
+      ),
+    ),
+    Text(
+      text: " - End Times",
+    ),
+  ]),
+  channel: ChannelTag(
+    id: "UCgQrexnNSHAMbr3VW4iY8rQ",
+    name: "Lofi Cody",
+    avatar: [
+      Thumbnail(
+        url: "https://yt3.ggpht.com/hlisRlBoZc6KLf_5zJlt5DWgBPCqM0ozetukaWDugRdLlNvzVihsb6hyY582l5LMehuc88o84g=s88-c-k-c0x00ffffff-no-rj",
+        width: 88,
+        height: 88,
+      ),
+    ],
+    verification: artist,
+    subscriber_count: Some(1930),
+  ),
+  collaborators: [
+    ChannelTag(
+      id: "UCgQrexnNSHAMbr3VW4iY8rQ",
+      name: "Lofi Cody",
+      avatar: [
+        Thumbnail(
+          url: "https://yt3.ggpht.com/hlisRlBoZc6KLf_5zJlt5DWgBPCqM0ozetukaWDugRdLlNvzVihsb6hyY582l5LMehuc88o84g=s88-c-k-c0x00ffffff-no-rj",
+          width: 88,
+          height: 88,
+        ),
+      ],
+      verification: artist,
+      subscriber_count: Some(1930),
+    ),
+    ChannelTag(
+      id: "UCBYOkZv9WfAStBMsw4KJ4tQ",
+      name: "DarkNuck",
+      avatar: [
+        Thumbnail(
+          url: "https://yt3.ggpht.com/-dGeEXm7DeuIug0NbqTU05WFEwn7p1Ck3xWf1iurQ97tayJseilk-BcyUfnGaEADsFFjBFLf4xk=s88-c-k-c0x00ffffff-no-rj",
+          width: 88,
+          height: 88,
+        ),
+      ],
+      verification: artist,
+      subscriber_count: Some(1200),
+    ),
+  ],
+  view_count: 190280,
+  like_count: Some(2997),
+  publish_date: "[date]",
+  publish_date_txt: Some("Jul 22, 2024"),
+  is_live: false,
+  is_ccommons: false,
+  chapters: [
+    Chapter(
+      name: "Outer Wilds Theme",
+      position: 0,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_933.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCAY5lNYhGKJRnZLd-edHELUKeI8Q",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCM4QsTZ4K8wPWCUv5fSa22MSgJZQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Timber Hearth",
+      position: 161,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_161900.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAbQi69h9fVOrKJbz4hR7cderiCNg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_161900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCgc4Y7xorFBJB8ZRlwZt5fxAdXnw",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Space",
+      position: 351,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_367833.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB7vLHNeOnu5PP1kLXyohxLNZkdPQ",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_367833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCggk6XzVnEFV1XHZ8Bs6zsCv-vuQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Castaways",
+      position: 525,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_535833.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB3H12wjFEYPSq2uz8xwcSLSv4rAw",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_535833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEHT_Qxo6ghQX2UWhKbF-N5WgSGw",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Morning",
+      position: 662,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_675800.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBRUMNczd1YTTRpzg2_8e9CnbjAVg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_675800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBHihvjpmEnKdRwn8v4qdm9wHojsw",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "The Search",
+      position: 771,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_794300.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAHzxkeZyeRnxBveSVxqObtF5ZzyQ",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_794300.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBr_rWkJFUY1ULvtnkLQ9C6LdqiCQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Nomai Ruins",
+      position: 916,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_934200.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCswOaCVE__QRlQgNIfTH3Y_znNuw",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_934200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBCrjGgXSKUeYmiQRGVz363JYhP1w",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "End Times",
+      position: 1028,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1030266.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBOxGws8gqOjcYyVlOZhRYt9Y4rhw",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1030266.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDc4J5JwDrAA5e85pGWRkevPU1YUQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Travellers",
+      position: 1160,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1163200.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB8cEkUFm8mof1FcD2GwMU5N_Fz0Q",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1163200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAGLaNrc3ziYdC9gyKRLDDpvEyZlQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "14.3 Billion Years",
+      position: 1301,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1324100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDfLuMohrvArTzKExcWT47WWuQU4w",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1324100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCSXoxQx8TY7jvtmtiTtmGId9YnKg",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Outer Wilds Theme",
+      position: 1447,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1471100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDsgefw0L6pcRkgt1DVV6px9vIHKg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1471100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAU87R4UdojbWA5jOEGbd2aNYhKvg",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Timber Hearth",
+      position: 1608,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1632100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCg28hvg--5N6LtKrMAcV2M6_duDA",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1632100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCruLsDlolwpJBgna7-26kIcjSJYA",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Space",
+      position: 1798,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1800100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDTsuIyKtN8iEWblpaBTAoxXteaRA",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1800100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLD6-VDPfDKmWtK6O2H4U2VxxCF8FQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Castaways",
+      position: 1972,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1995933.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLA1dlvXm-34OQUnA6w4gRnejMcQFA",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_1995933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDO34S4j9NIHC3ZJr9no8LMBizEzw",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Morning",
+      position: 2109,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2131933.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAB_d9JsbcCkJRxAzVgpUiFayAz-A",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2131933.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCc_rGHZdKOZj57IKMDuTKSm-x8jA",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "The Search",
+      position: 2218,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2221900.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDzbOAHRMUH3-WznsFsVwV1d_KUJg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2221900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDGFR1yWR5C7ksYFPDI7S_k5sdsbA",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Nomai Ruins",
+      position: 2363,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2371900.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCaKJISrVXtSYGREQzWkTohzavMAg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2371900.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB3OUhWVYM6_MJu0O1S4_YECrnLpQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "End Times",
+      position: 2475,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2485800.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBVsaiNVsE_apudrf7xzVwt4u27qQ",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2485800.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDeeO1vJ-X_Y7rmkgNzQ8jjXNpP5A",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Travellers",
+      position: 2607,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2628833.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAha3Fkx2mgFqOwXYj-t0ZnG5u98Q",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2628833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBH3yZEGIn1DPPLjrzEgQ-0UIVIHQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "14.3 Billion Years",
+      position: 2748,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2754833.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBfDgCuLe6Q10ZOoVjgmRINx8SnWg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2754833.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDDMBvk-3_-hHkeR5kpWvExuGiU2w",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Outer Wilds Theme",
+      position: 2896,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2908200.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDu_xTiNE6YWeIYM2GNZFoqKYEckQ",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_2908200.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCGjfr3ryHqiJqAxR4UP17MFvu8ag",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Timber Hearth",
+      position: 3057,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3083233.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLB3UOe0XDLCJ9dquHYe1K9JYr278g",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3083233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLBW5onRiVqyzOuK5590kuqst04QEw",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Space",
+      position: 3247,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3265233.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBLZzPaWb0w5W_NOLI5r0udUTFkbA",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3265233.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCKXwvy7VJZvcTYZBdpIl3qOXHN-Q",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Castaways",
+      position: 3421,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3431100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDG0AhQdvDwjAGruQ0ptITec-UTYA",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3431100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCYg8jqDjZ3Ug_2vMqNQ5AGuDAzwQ",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "Nomai Ruins",
+      position: 3553,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3564100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAmIsHogg9MmBoYZrv7nN_OnZaB8w",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3564100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCQJXqWR7n43yDT5fHI1tfVyr0gag",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+    Chapter(
+      name: "End Times",
+      position: 3665,
+      thumbnail: [
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3690100.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDHzy6OmuLIDmlQzv5CIi7fcx0gPg",
+          width: 168,
+          height: 94,
+        ),
+        Thumbnail(
+          url: "https://i.ytimg.com/vi/FrLNl9heUHc/hqdefault_3690100.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB1SsrQKayI9jmPYiHidAKC9TGR9Q",
+          width: 336,
+          height: 188,
+        ),
+      ],
+    ),
+  ],
+  recommended: Paginator(
+    count: None,
+    items: [
+      VideoItem(
+        id: "Se2rVKlFYZM",
+        name: "Outer Wilds OST beats to study/relax to 🪐 (Full Soundtrack Edition)",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/Se2rVKlFYZM/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLC8cWMN_ViwvAJve1Nz6xsYYm5L_A&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/Se2rVKlFYZM/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDEABF0CbKX79tY4e8mu1BgZSK_hw&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("1y ago"),
+        view_count: Some(159000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "ipBcyRJ4k4g",
+        name: "The Legend of Zelda but it\'s lofi beats (parts 1 & 2)",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/ipBcyRJ4k4g/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCep3LGpOBNGF8CqUXFYwJ_Uxie_g&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/ipBcyRJ4k4g/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB_VRJflLR91tJWocRvhyi6Bz69Og&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("2y ago"),
+        view_count: Some(348000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "hi87-ewkY-w",
+        name: "OUTER WILDS PIANO ALBUM COVER",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/hi87-ewkY-w/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLC2VuyrDRCeCYfZjioAfbMlorg0CA&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/hi87-ewkY-w/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAYUXVHxtpTtSlAVXW9bCO_mBQY4w&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("2y ago"),
+        view_count: Some(296000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "4xDzrJKXOOY",
+        name: "synthwave radio 🌌 beats to chill/game to",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/4xDzrJKXOOY/hqdefault.jpg?v=698f87d4&sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCnDSUhv64C_iUilfDT7stigltmkQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/4xDzrJKXOOY/hqdefault.jpg?v=698f87d4&sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC_UWSHSxAtec3ZsCvWLYVlhpb9HA&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: None,
+        view_count: Some(1800),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "X35xhAvx8Dw",
+        name: "never forget — flying to C418 minecraft music",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/X35xhAvx8Dw/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCvhk58kjrIl_9H69Bc_5jOFJzW_w&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/X35xhAvx8Dw/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDIhEyJtQOxG_b37ldcNuFl6Vd6Vg&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("5d ago"),
+        view_count: Some(2200),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "tn80RiPe0s8",
+        name: "Retro Japanese Town Ambience 🏮 Lofi Hip Hop Beats for Study & Chill",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/tn80RiPe0s8/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAhqUDPJpV9pd6txR8MiFziB9XtYQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/tn80RiPe0s8/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLArbfROIjkAMb4EQ0IaR_g87hazyw&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("9mo ago"),
+        view_count: Some(648000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "JPyaFR7poL4",
+        name: "Outer Wilds Soundtrack (Andrew Prahlow)",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/JPyaFR7poL4/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARh_IEIoJTAP&rs=AOn4CLAeaONH_0b_de_Eg9BKmXTJ97sIgw",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/JPyaFR7poL4/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYfyBCKCUwDw==&rs=AOn4CLDX_r_LhsSBlrlq1eLEcw7mpPef5w",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("7y ago"),
+        view_count: Some(2300000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "oCaOSz13h_o",
+        name: "Zelda & Chill Trilogy",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/oCaOSz13h_o/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDeMX24k_ovLpUX6tYTupnc0FLyqQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/oCaOSz13h_o/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCbLG45jhnCSrFiwayNE2ZP-d6KXw&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("3y ago"),
+        view_count: Some(3400000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "nAAPX2o4HSo",
+        name: "PROJECT HAIL MARY | The Petrova Line ( 1 Hour of Ambient Project Hail Mary Soundtrack Music)",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/nAAPX2o4HSo/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBRe4fMiivVafNdxVDDC-LTfs7g5A&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/nAAPX2o4HSo/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC160PDotW-lPIHS59Vp8VeBIfeBA&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("7mo ago"),
+        view_count: Some(714000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "qCqf7D2WpFE",
+        name: "Hollow Knight but it\'s lofi beats | No AI",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/qCqf7D2WpFE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCoRiWXCg423xZvmjdDdhE7971ZkQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/qCqf7D2WpFE/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB6yfblX6H-nMjkNvH-CGch62bW6g&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("2y ago"),
+        view_count: Some(397000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "Wqkadqsz87U",
+        name: "Outer Wilds - Album Covers",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/Wqkadqsz87U/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLA4JCySnj820F4r6cyiSBw1nmKYnQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/Wqkadqsz87U/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC0d3D13p94d_6bOz7sr688kkFg_g&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("4y ago"),
+        view_count: Some(359000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "m5MW06O5Lhc",
+        name: "Outer Wilds Covers ::)",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/m5MW06O5Lhc/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARg2ICYofzAP&rs=AOn4CLB0gUFpXEGlZ1x97EOHqE4S-GsgLw",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/m5MW06O5Lhc/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYNiAmKH8wDw==&rs=AOn4CLCxYO53lDTCdzb0wix-TBq5lMNoAw",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("1y ago"),
+        view_count: Some(64000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "sWtEYPva4A0",
+        name: "Relaxing Zelda Music with Campfire Ambience",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/sWtEYPva4A0/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDJS2uf4aYaMxiUlptg0EW4DoA6CQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/sWtEYPva4A0/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC-Q6qsBuazmYEG-J8mCyuRqEZEqg&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("5y ago"),
+        view_count: Some(12000000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "A7vMrjsBMTI",
+        name: "Lofi Undertale - Beats To Stay Determined To",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/A7vMrjsBMTI/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBZIg2vXFBt-0_oajsxeZe6g-Ly-w&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/A7vMrjsBMTI/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDAmYYd2sT1neTCaXj1qHV-kYkPHw&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("5y ago"),
+        view_count: Some(8300000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "xLo-BrCh7JQ",
+        name: "Soothing Minecraft - Relaxing Farm Morning",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/xLo-BrCh7JQ/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBnP-3nCTSXSorcSEWMpJQEZsMiSQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/xLo-BrCh7JQ/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLC137RwOlqUXefvSUXxN3Vo9JRxpg&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("1y ago"),
+        view_count: Some(3300000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "mDZf-fjBxz4",
+        name: "Outer Wilds OST - Travelers (All Instruments Join) [1 Hour]",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/mDZf-fjBxz4/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBSfd2pI4UtcCfG4w5JEorAXNq1uw",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/mDZf-fjBxz4/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLB9ytyncmDdFP4jLldS5OWJt70jyA",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("7y ago"),
+        view_count: Some(1000000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "eEZF9iIv5XM",
+        name: "MedievaLo-Fi | Lofi Beats for the Medieval Knight you always wanted to be 👑",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/eEZF9iIv5XM/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBAIqROPhcdtEnnBSAga5lNeyHE4Q&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/eEZF9iIv5XM/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLCA0_OWkzmblKA1QQFBpaUVA2d_RA&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("3y ago"),
+        view_count: Some(3900000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "lEW0YTORA5E",
+        name: "Study with Me in Hollow Knight | Knight\'s Studies | 25/5 Pomodoro Timer [2hr] [2K]",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/lEW0YTORA5E/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAGrqMkO0YUc_-cqG8U7r4EvJkF4w&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/lEW0YTORA5E/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLDhmXwOjihXIxZQP2PST86W788Zsw&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("2y ago"),
+        view_count: Some(1000000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "-RkMnFkMAF4",
+        name: "JSOLO - BEYOND THE OUTER WILDS",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/-RkMnFkMAF4/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARh_IDwoMTAP&rs=AOn4CLAcxuK2aviP9mCps2eB-MririDIpA",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/-RkMnFkMAF4/hqdefault.jpg?sqp=-oaymwE9CNACELwBSFryq4qpAy8IARUAAAAAGAElAADIQj0AgKJDeAHwAQH4Af4JgALQBYoCDAgAEAEYfyA8KDEwDw==&rs=AOn4CLA1N47hWFopS_EsWsQRj8B_avkKhQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("1y ago"),
+        view_count: Some(19000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+      VideoItem(
+        id: "cuDzX5jIcAE",
+        name: "harry potter lofi – beats to chill/practice magic to✨",
+        duration: None,
+        thumbnail: [
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/cuDzX5jIcAE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDsM6g7Mfc0YGAOD-W5_GiLla9aQQ&usqp=CBQ",
+            width: 168,
+            height: 94,
+          ),
+          Thumbnail(
+            url: "https://i.ytimg.com/vi/cuDzX5jIcAE/hqdefault.jpg?sqp=-oaymwEjCNACELwBSFryq4qpAxUIARUAAAAAGAElAADIQj0AgKJDeAE=&rs=AOn4CLAUMeXKaV8FnlGpO64ckqpsKQw7fg&usqp=CBQ",
+            width: 336,
+            height: 188,
+          ),
+        ],
+        channel: None,
+        publish_date: "[date]",
+        publish_date_txt: Some("3y ago"),
+        view_count: Some(1400000),
+        is_live: false,
+        is_short: false,
+        is_upcoming: false,
+        short_description: None,
+      ),
+    ],
+    ctoken: Some("CBQSDRILRnJMTmw5aGVVSGMYACqfBk1nb0lnZUNoeHZucnZQQnkyczZMNnd6RUJBckJCQW9EOGo0QUNnM0NQZ29JazhPVnlzcnE2dlpKQ2dQeVBnQUtEc0ktQ3dpSXAtS1RrWm1YeUlvQkNnUHlQZ0FLRHNJLUN3anN4NUhobnZfT2w0WUJDZ1B5UGdBS0RzSS1Dd2ptOGR5VXlmVzhpT01CQ2dQeVBnQUtEY0ktQ2dpODRNZmZ3TENjdjE4S0FfSS1BQW9Pd2o0TENNLWwtNTdpaU0yX3RnRUtBX0ktQUFvTndqNEtDTDdCcHZmUndxYi1KQW9EOGo0QUNnN0NQZ3NJLW9fZTY3UEpvNU9nQVFvRDhqNEFDZzdDUGdzSXFycmcwZmJyZzRDY0FRb0Q4ajRBQ2c3Q1Bnc0kwY2phN01QOXA1V29BUW9EOGo0QUNnM0NQZ29JdGVmUDJlck94dFJhQ2dQeVBnQUtEc0ktQ3dpWDNPU2R1dHJGeVpzQkNnUHlQZ0FLRHNJLUN3aU53T3ZlajR6UnRiRUJDZ1B5UGdBS0RjSS1DZ2l5NG9UWTQ1WHozUU1LQV9JLUFBb093ajRMQ0pUWmg0WHJ3SV9keEFFS0FfSS1BQW9Pd2o0TENMNk9oOGFmXzVlYm1BRUtBX0ktQUFvTndqNEtDUFBLdjVIaXZwR2plQW9EOGo0QUNnN0NQZ3NJa1lmRW5KT003YUtVQVFvRDhqNEFDZzdDUGdzSTNvQ3d5TVdUdzR6NUFRb0Q4ajRBQ2czQ1Bnb0lnZUNoeHZucnZQQnlFaFFBQWdRR0NBb01EaEFTRkJZWUdod2VJQ0lrSmhvRUNBQVFBUm9FQ0FJUUF4b0VDQVFRQlJvRUNBWVFCeG9FQ0FnUUNSb0VDQW9RQ3hvRUNBd1FEUm9FQ0E0UUR4b0VDQkFRRVJvRUNCSVFFeG9FQ0JRUUZSb0VDQllRRnhvRUNCZ1FHUm9FQ0JvUUd4b0VDQndRSFJvRUNCNFFIeG9FQ0NBUUlSb0VDQ0lRSXhvRUNDUVFKUm9FQ0NZUUp5b1VBQUlFQmdnS0RBNFFFaFFXR0JvY0hpQWlKQ1lqD3dhdGNoLW5leHQtZmVlZA%3D%3D"),
+    visitor_data: Some("CgtQbnZRdGVXdUpDNCi_47XYBjIKCgJBUhIEGgAgFQ%3D%3D"),
+    endpoint: next,
+  ),
+  top_comments: Paginator(
+    count: None,
+    items: [],
+    ctoken: Some("Eg0SC0ZyTE5sOWhlVUhjGAYyJSIRIgtGckxObDloZVVIYzAAeAJCEGNvbW1lbnRzLXNlY3Rpb24%3D"),
+    visitor_data: Some("CgtQbnZRdGVXdUpDNCi_47XYBjIKCgJBUhIEGgAgFQ%3D%3D"),
+    endpoint: next,
+  ),
+  latest_comments: Paginator(
+    count: None,
+    items: [],
+    ctoken: Some("Eg0SC0ZyTE5sOWhlVUhjGAYyOyIUIgtGckxObDloZVVIYzABeALwAwEwAUIhZW5nYWdlbWVudC1wYW5lbC1jb21tZW50cy1zZWN0aW9u"),
+    visitor_data: Some("CgtQbnZRdGVXdUpDNCi_47XYBjIKCgJBUhIEGgAgFQ%3D%3D"),
+    endpoint: next,
+  ),
+  visitor_data: Some("CgtQbnZRdGVXdUpDNCi_47XYBjIKCgJBUhIEGgAgFQ%3D%3D"),
+)

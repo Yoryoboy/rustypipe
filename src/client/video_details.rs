@@ -251,21 +251,44 @@ impl MapResponse<VideoDetails> for response::VideoDetails {
             }
         };
 
-        let (channel_id, channel_name) = match owner.title {
-            crate::serializer::text::TextComponent::Browse {
-                text,
-                page_type,
-                browse_id,
-                ..
-            } => match page_type {
-                response::url_endpoint::PageType::Channel => (browse_id, text),
-                _ => {
-                    return Err(ExtractionError::InvalidData(
-                        "invalid channel link type".into(),
-                    ))
+        let collaborators = owner
+            .navigation_endpoint
+            .and_then(|ep| ep.show_dialog_command)
+            .map(|cmd| {
+                cmd.panel_loading_strategy
+                    .inline_content
+                    .dialog_view_model
+                    .custom_content
+                    .list_view_model
+                    .list_items
+                    .into_iter()
+                    .filter_map(|item| {
+                        map_collaborator(item.list_item_view_model, ctx.lang, &mut warnings)
+                    })
+                    .collect::<Vec<_>>()
+            })
+            .unwrap_or_default();
+
+        let channel = match owner.title {
+            Some(title) => {
+                let (id, name, _) = map_channel_link(title)?;
+                ChannelTag {
+                    id,
+                    name,
+                    avatar: owner.thumbnail.into(),
+                    verification: owner.badges.into(),
+                    subscriber_count: owner.subscriber_count_text.and_then(|txt| {
+                        util::parse_large_numstr_or_warn(&txt, ctx.lang, &mut warnings)
+                    }),
                 }
-            },
-            _ => return Err(ExtractionError::InvalidData("invalid channel link".into())),
+            }
+            // Videos with multiple collaborators are owned by the first one
+            None => collaborators
+                .first()
+                .cloned()
+                .ok_or(ExtractionError::InvalidData(
+                    "could not find video owner".into(),
+                ))?,
         };
 
         let visitor_data = self
@@ -347,15 +370,8 @@ impl MapResponse<VideoDetails> for response::VideoDetails {
                 id: video_id,
                 name: title,
                 description,
-                channel: ChannelTag {
-                    id: channel_id,
-                    name: channel_name,
-                    avatar: owner.thumbnail.into(),
-                    verification: owner.badges.into(),
-                    subscriber_count: owner.subscriber_count_text.and_then(|txt| {
-                        util::parse_large_numstr_or_warn(&txt, ctx.lang, &mut warnings)
-                    }),
-                },
+                channel,
+                collaborators,
                 view_count,
                 like_count,
                 publish_date,
@@ -664,6 +680,85 @@ fn map_comment_vm(
     })
 }
 
+/// Get the channel ID, name and verification status from a channel link
+fn map_channel_link(
+    link: crate::serializer::text::TextComponent,
+) -> Result<(String, String, Verification), ExtractionError> {
+    match link {
+        crate::serializer::text::TextComponent::Browse {
+            text,
+            page_type,
+            browse_id,
+            verification,
+        } => match page_type {
+            response::url_endpoint::PageType::Channel => Ok((browse_id, text, verification)),
+            _ => Err(ExtractionError::InvalidData(
+                "invalid channel link type".into(),
+            )),
+        },
+        _ => Err(ExtractionError::InvalidData("invalid channel link".into())),
+    }
+}
+
+fn map_collaborator(
+    item: response::video_details::CollaboratorItem,
+    lang: Language,
+    warnings: &mut Vec<String>,
+) -> Option<ChannelTag> {
+    let (id, name, verification) = match map_channel_link(item.title) {
+        Ok(link) => link,
+        Err(e) => {
+            warnings.push(format!("collaborator: {e}"));
+            return None;
+        }
+    };
+    // Subtitle format: `@handle • 1.93K subscribers`
+    let subscriber_count = item
+        .subtitle
+        .as_deref()
+        .and_then(|txt| txt.rsplit_once('•'))
+        .and_then(|(_, txt)| {
+            let txt = txt.trim_matches(|c: char| {
+                c.is_whitespace() || matches!(c, '\u{200e}' | '\u{2068}' | '\u{2069}')
+            });
+            util::parse_large_numstr_or_warn(txt, lang, warnings)
+        });
+
+    Some(ChannelTag {
+        id,
+        name,
+        avatar: item
+            .leading_accessory
+            .map(|a| {
+                a.avatar_view_model
+                    .image
+                    .sources
+                    .into_iter()
+                    .map(|src| {
+                        let size = avatar_size_from_url(&src.url).unwrap_or_default();
+                        crate::model::Thumbnail {
+                            url: src.url,
+                            width: size,
+                            height: size,
+                        }
+                    })
+                    .collect()
+            })
+            .unwrap_or_default(),
+        verification,
+        subscriber_count,
+    })
+}
+
+/// Get the size of a square avatar image from its URL
+/// (e.g. `https://yt3.ggpht.com/...=s88-c-k-c0x00ffffff-no-rj` => 88)
+fn avatar_size_from_url(url: &str) -> Option<u32> {
+    let (_, params) = url.rsplit_once('=')?;
+    params
+        .split('-')
+        .find_map(|p| p.strip_prefix('s').and_then(|s| s.parse().ok()))
+}
+
 #[cfg(test)]
 mod tests {
     use std::{fs::File, io::BufReader};
@@ -683,6 +778,7 @@ mod tests {
     #[case::chapters("chapters", "nFDBxBUfE74")]
     #[case::live("live", "86YLFOog4GM")]
     #[case::agegate("agegate", "HRKu0cvrr_o")]
+    #[case::collab("collab", "FrLNl9heUHc")]
     #[case::ab_newdesc("20220924_newdesc", "ZeerrnuLi5E")]
     #[case::ab_new_cont("20221011_new_continuation", "ZeerrnuLi5E")]
     #[case::ab_no_recommends("20221011_rec_isr", "nFDBxBUfE74")]

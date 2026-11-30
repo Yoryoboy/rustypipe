@@ -33,6 +33,7 @@ VideoDetails(
     verification: artist,
     subscriber_count: Some(33900),
   ),
+  collaborators: [],
   view_count: 20304,
   like_count: Some(146),
   publish_date: "[date]",

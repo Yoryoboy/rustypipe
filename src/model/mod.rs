@@ -652,6 +652,14 @@ pub struct VideoDetails {
     pub description: RichText,
     /// Channel of the video
     pub channel: ChannelTag,
+    /// Collaborating channels of the video
+    ///
+    /// Videos can be published by multiple channels. The first collaborator
+    /// owns the video and is also returned as [`channel`](Self::channel).
+    ///
+    /// Empty for videos published by a single channel.
+    #[serde(default)]
+    pub collaborators: Vec<ChannelTag>,
     /// Number of views / current viewers in case of a livestream.
     pub view_count: u64,
     /// Number of likes

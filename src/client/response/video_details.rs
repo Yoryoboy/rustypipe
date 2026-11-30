@@ -224,13 +224,112 @@ pub(crate) struct VideoOwner {
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(crate) struct VideoOwnerRenderer {
-    pub title: TextComponent,
+    /// Channel link. Not present for videos with multiple collaborators.
+    pub title: Option<TextComponent>,
+    #[serde(default)]
     pub thumbnail: Thumbnails,
     #[serde_as(as = "Option<Text>")]
     pub subscriber_count_text: Option<String>,
     #[serde(default)]
     #[serde_as(as = "VecSkipError<_>")]
     pub badges: Vec<ChannelBadge>,
+    /// Opens the collaborator dialog for videos with multiple collaborators.
+    /// Contains a browse endpoint for single-channel videos (not needed).
+    pub navigation_endpoint: Option<OwnerNavigationEndpoint>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct OwnerNavigationEndpoint {
+    pub show_dialog_command: Option<ShowDialogCommand>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct ShowDialogCommand {
+    pub panel_loading_strategy: PanelLoadingStrategy,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct PanelLoadingStrategy {
+    pub inline_content: DialogInlineContent,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct DialogInlineContent {
+    pub dialog_view_model: DialogViewModel,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct DialogViewModel {
+    pub custom_content: DialogCustomContent,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct DialogCustomContent {
+    pub list_view_model: CollaboratorList,
+}
+
+/// List of the collaborators of a video
+#[serde_as]
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorList {
+    #[serde_as(as = "VecSkipError<_>")]
+    pub list_items: Vec<CollaboratorItemWrap>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorItemWrap {
+    pub list_item_view_model: CollaboratorItem,
+}
+
+/// Collaborator channel of a video
+#[serde_as]
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorItem {
+    /// Channel link
+    #[serde_as(as = "AttributedText")]
+    pub title: TextComponent,
+    /// Channel handle and subscriber count (e.g. `@loficody • 1.93K subscribers`)
+    #[serde_as(as = "Option<AttributedText>")]
+    pub subtitle: Option<String>,
+    /// Channel avatar
+    pub leading_accessory: Option<CollaboratorAvatarWrap>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorAvatarWrap {
+    pub avatar_view_model: CollaboratorAvatar,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorAvatar {
+    pub image: CollaboratorAvatarImage,
+}
+
+/// Avatar image sources (without width/height, the size is encoded in the URL)
+#[serde_as]
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorAvatarImage {
+    #[serde(default)]
+    #[serde_as(as = "VecSkipError<_>")]
+    pub sources: Vec<CollaboratorAvatarSource>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct CollaboratorAvatarSource {
+    pub url: String,
 }
 
 /// Shows additional video metadata. Its only known use is for
