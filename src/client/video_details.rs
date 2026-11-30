@@ -294,14 +294,21 @@ impl MapResponse<VideoDetails> for response::VideoDetails {
 
         let mut chapter_panel = None;
         let mut comment_panel = None;
-        engagement_panels.c.into_iter().for_each(|panel| match panel.engagement_panel_section_list_renderer {
-            response::video_details::EngagementPanelRenderer::EngagementPanelMacroMarkersDescriptionChapters { content } => {
-                chapter_panel = Some(content);
-            },
-            response::video_details::EngagementPanelRenderer::EngagementPanelCommentsSection { header } => {
-                comment_panel = Some(header);
-            },
-            response::video_details::EngagementPanelRenderer::None => {},
+        engagement_panels.c.into_iter().for_each(|panel| {
+            let response::video_details::EngagementPanelRendererWrap::Tagged(panel) =
+                panel.engagement_panel_section_list_renderer
+            else {
+                return;
+            };
+            match panel {
+                response::video_details::EngagementPanelRenderer::EngagementPanelMacroMarkersDescriptionChapters { content } => {
+                    chapter_panel = Some(content);
+                },
+                response::video_details::EngagementPanelRenderer::EngagementPanelCommentsSection { header } => {
+                    comment_panel = Some(header);
+                },
+                response::video_details::EngagementPanelRenderer::None => {},
+            }
         });
 
         let chapters = chapter_panel

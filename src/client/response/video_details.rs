@@ -351,7 +351,19 @@ pub(crate) struct RecommendationResults {
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(crate) struct EngagementPanel {
-    pub engagement_panel_section_list_renderer: EngagementPanelRenderer,
+    pub engagement_panel_section_list_renderer: EngagementPanelRendererWrap,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(untagged)]
+pub(crate) enum EngagementPanelRendererWrap {
+    Tagged(EngagementPanelRenderer),
+    /// Newer panels are identified by `identifier.tag` instead of `targetId`
+    /// (e.g. `engagement-panel-timeline-view-consolidated`). They are ignored.
+    Identified {
+        #[allow(dead_code)]
+        identifier: serde::de::IgnoredAny,
+    },
 }
 
 /// The engagement panels are displayed below the video and contain chapter markers
