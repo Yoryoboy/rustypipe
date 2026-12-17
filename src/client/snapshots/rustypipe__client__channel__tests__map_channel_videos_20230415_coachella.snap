@@ -79,6 +79,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -120,6 +121,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -161,6 +163,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -202,6 +205,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -243,6 +247,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -284,6 +289,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -325,6 +331,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -366,6 +373,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -407,6 +415,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -448,6 +457,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -489,6 +499,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Back home in one week. The Mirage is the air, energizing new dimensions of Coachella. Use the first Mirage Rifts to interact with worlds created by BLACKPINK and Tobe Nwigwe. Visit the filters..."),
       ),
       VideoItem(
@@ -530,6 +541,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("YouTube invites you to Coachella with an all-access pass across 6 channels.\n\nAll stages. All weekend. Live. Watch the official livestream April 14-16 and 21-23 at youtube.com/coachella. \n\nSubscribe..."),
       ),
       VideoItem(
@@ -571,6 +583,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Discover the Mirage 🌌 From now until the festival, learn how to interact with this creative energy to unlock new experiences on the fields and beyond. Surprises are waiting to be uncovered..."),
       ),
       VideoItem(
@@ -612,6 +625,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("See you in the desert.\ncoachella.com"),
       ),
       VideoItem(
@@ -653,6 +667,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("(c) Goldenvoice 2022\n\nProject Management: Thomas Burhorn, Jennifer Schmid, Kirsten Söhl, Jan Kitlar\n\nInterview and Hamburg scenes\nCamera and sound recording: Kerem Gruber\n\nMEUTE - Holy Harbour..."),
       ),
       VideoItem(
@@ -694,6 +709,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -735,6 +751,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -776,6 +793,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -817,6 +835,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -858,6 +877,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -899,6 +919,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -940,6 +961,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -981,6 +1003,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1022,6 +1045,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1063,6 +1087,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1104,6 +1129,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1145,6 +1171,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1186,6 +1213,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1227,6 +1255,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -1268,6 +1297,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
     ],

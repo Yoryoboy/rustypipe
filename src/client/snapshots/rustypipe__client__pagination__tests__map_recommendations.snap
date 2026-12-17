@@ -40,6 +40,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -77,6 +78,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -114,6 +116,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -151,6 +154,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -188,6 +192,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -225,6 +230,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -262,6 +268,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -299,6 +306,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -336,6 +344,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -373,6 +382,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -410,6 +420,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -447,6 +458,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -484,6 +496,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -521,6 +534,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -558,6 +572,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -595,6 +610,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -632,6 +648,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -669,6 +686,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
     Video(VideoItem(
@@ -706,6 +724,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: None,
     )),
   ],

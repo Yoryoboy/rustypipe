@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 
 
+## Unreleased
+
+### 🚀 Features
+
+- Add `watch_progress` to `VideoItem` (percentage of the video watched by the user, only available for authenticated requests)
+
+
 ## [v0.11.4](https://codeberg.org/ThetaDev/rustypipe/compare/rustypipe/v0.11.3..rustypipe/v0.11.4) - 2025-04-23
 
 ### 🚀 Features

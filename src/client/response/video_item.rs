@@ -317,7 +317,20 @@ pub(crate) struct UpcomingEventData {
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(crate) struct TimeOverlay {
-    pub thumbnail_overlay_time_status_renderer: TimeOverlayRenderer,
+    /// Video length/live/short tag
+    pub thumbnail_overlay_time_status_renderer: Option<TimeOverlayRenderer>,
+    /// Watch progress (only present for authenticated requests)
+    pub thumbnail_overlay_resume_playback_renderer: Option<ResumePlaybackRenderer>,
+}
+
+#[serde_as]
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct ResumePlaybackRenderer {
+    /// Percentage of the video watched by the user (integer or float)
+    #[serde(default)]
+    #[serde_as(as = "DefaultOnError")]
+    pub percent_duration_watched: Option<f32>,
 }
 
 /// Badges are displayed on the video thumbnail and
@@ -444,7 +457,11 @@ impl IsLive for Vec<VideoBadge> {
 impl IsLive for Vec<TimeOverlay> {
     fn is_live(&self) -> bool {
         self.iter().any(|overlay| {
-            overlay.thumbnail_overlay_time_status_renderer.style == TimeOverlayStyle::Live
+            overlay
+                .thumbnail_overlay_time_status_renderer
+                .as_ref()
+                .map(|r| r.style == TimeOverlayStyle::Live)
+                .unwrap_or_default()
         })
     }
 }
@@ -452,9 +469,37 @@ impl IsLive for Vec<TimeOverlay> {
 impl IsShort for Vec<TimeOverlay> {
     fn is_short(&self) -> bool {
         self.iter().any(|overlay| {
-            overlay.thumbnail_overlay_time_status_renderer.style == TimeOverlayStyle::Shorts
+            overlay
+                .thumbnail_overlay_time_status_renderer
+                .as_ref()
+                .map(|r| r.style == TimeOverlayStyle::Shorts)
+                .unwrap_or_default()
         })
     }
+}
+
+trait WatchProgress {
+    fn watch_progress(&self) -> Option<f32>;
+}
+
+impl WatchProgress for Vec<TimeOverlay> {
+    fn watch_progress(&self) -> Option<f32> {
+        self.iter()
+            .find_map(|overlay| {
+                overlay
+                    .thumbnail_overlay_resume_playback_renderer
+                    .as_ref()
+                    .and_then(|r| r.percent_duration_watched)
+            })
+            .and_then(norm_percent)
+    }
+}
+
+/// Limit a watch progress percentage to the range 0-100
+///
+/// Returns [`None`] for non-finite values (so that [`VideoItem`] can safely implement [`Eq`]).
+fn norm_percent(p: f32) -> Option<f32> {
+    p.is_finite().then(|| p.clamp(0.0, 100.0))
 }
 
 /// Result of mapping a list of different YouTube enities
@@ -502,15 +547,15 @@ impl<T> YouTubeListMapper<T> {
     fn map_video(&mut self, video: VideoRenderer) -> VideoItem {
         let is_live = video.thumbnail_overlays.is_live() || video.badges.is_live();
         let is_short = video.thumbnail_overlays.is_short();
+        let watch_progress = video.thumbnail_overlays.watch_progress();
 
         let length_text = video.length_text.or_else(|| {
             video
                 .thumbnail_overlays
                 .into_iter()
-                .find(|ol| {
-                    ol.thumbnail_overlay_time_status_renderer.style == TimeOverlayStyle::Default
-                })
-                .map(|ol| ol.thumbnail_overlay_time_status_renderer.text)
+                .filter_map(|ol| ol.thumbnail_overlay_time_status_renderer)
+                .find(|r| r.style == TimeOverlayStyle::Default)
+                .map(|r| r.text)
         });
 
         VideoItem {
@@ -550,6 +595,7 @@ impl<T> YouTubeListMapper<T> {
             is_live,
             is_short,
             is_upcoming: video.upcoming_event_data.is_some(),
+            watch_progress,
             short_description: video
                 .detailed_metadata_snippets
                 .and_then(|snippets| snippets.into_iter().next().map(|s| s.snippet_text))
@@ -583,6 +629,7 @@ impl<T> YouTubeListMapper<T> {
             is_live: false,
             is_short: true,
             is_upcoming: false,
+            watch_progress: None,
             short_description: None,
         }
     }
@@ -603,6 +650,7 @@ impl<T> YouTubeListMapper<T> {
                 is_live: false,
                 is_short: true,
                 is_upcoming: false,
+                watch_progress: None,
                 short_description: None,
             })
         } else {
@@ -661,6 +709,7 @@ impl<T> YouTubeListMapper<T> {
             is_live,
             is_short: video.thumbnail_overlays.is_short(),
             is_upcoming: video.upcoming_event_data.is_some(),
+            watch_progress: video.thumbnail_overlays.watch_progress(),
             short_description: None,
         }
     }
@@ -723,25 +772,19 @@ impl<T> YouTubeListMapper<T> {
         let tn = lockup.content_image.into_image();
         match lockup.content_type {
             LockupContentType::LockupContentTypePlaylist => {
+                let video_count = tn.first_badge().and_then(|badge| {
+                    util::parse_numeric(&badge.thumbnail_badge_view_model.text).ok()
+                });
                 Some(YouTubeItem::Playlist(PlaylistItem {
                     id: lockup.content_id,
                     name: md.title,
                     thumbnail: tn.image.into(),
                     channel: self.channel.clone(),
-                    video_count: tn
-                        .overlays
-                        .first()
-                        .and_then(|ol| {
-                            ol.thumbnail_overlay_badge_view_model
-                                .thumbnail_badges
-                                .first()
-                        })
-                        .and_then(|badge| {
-                            util::parse_numeric(&badge.thumbnail_badge_view_model.text).ok()
-                        }),
+                    video_count,
                 }))
             }
             LockupContentType::LockupContentTypeVideo => {
+                let watch_progress = tn.watch_progress().and_then(norm_percent);
                 let mut mdr = md
                     .metadata
                     .content_metadata_view_model
@@ -773,17 +816,9 @@ impl<T> YouTubeListMapper<T> {
                 Some(YouTubeItem::Video(VideoItem {
                     id: lockup.content_id,
                     name: md.title,
-                    duration: tn
-                        .overlays
-                        .first()
-                        .and_then(|ol| {
-                            ol.thumbnail_overlay_badge_view_model
-                                .thumbnail_badges
-                                .first()
-                        })
-                        .and_then(|badge| {
-                            util::parse_video_length(&badge.thumbnail_badge_view_model.text)
-                        }),
+                    duration: tn.first_badge().and_then(|badge| {
+                        util::parse_video_length(&badge.thumbnail_badge_view_model.text)
+                    }),
                     thumbnail: tn.image.into(),
                     channel,
                     publish_date: publish_date_txt.as_deref().and_then(|t| {
@@ -794,6 +829,7 @@ impl<T> YouTubeListMapper<T> {
                     is_live: false,
                     is_short: false,
                     is_upcoming: false,
+                    watch_progress,
                     short_description: None,
                 }))
             }
@@ -961,5 +997,163 @@ impl YouTubeListMapper<PlaylistItem> {
     pub(crate) fn map_response(&mut self, mut res: MapResult<Vec<YouTubeListItem>>) {
         self.warnings.append(&mut res.warnings);
         res.c.into_iter().for_each(|item| self.map_item(item));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use rstest::rstest;
+
+    use super::*;
+
+    fn map_items(items: serde_json::Value) -> Vec<YouTubeItem> {
+        let items: Vec<YouTubeListItem> = serde_json::from_value(items).unwrap();
+        let mut mapper = YouTubeListMapper::<YouTubeItem>::new(Language::En);
+        mapper.map_response(MapResult {
+            c: items,
+            warnings: Vec::new(),
+        });
+        assert!(mapper.warnings.is_empty(), "{:?}", mapper.warnings);
+        mapper.items
+    }
+
+    fn lockup_video(overlays: serde_json::Value) -> serde_json::Value {
+        serde_json::json!([{
+            "lockupViewModel": {
+                "contentId": "ZZZZZZZZZZZ",
+                "contentType": "LOCKUP_CONTENT_TYPE_VIDEO",
+                "contentImage": {
+                    "thumbnailViewModel": {
+                        "image": {"sources": [{"url": "https://i.ytimg.com/vi/ZZZZZZZZZZZ/hq.jpg", "width": 480, "height": 270}]},
+                        "overlays": overlays
+                    }
+                },
+                "metadata": {
+                    "lockupMetadataViewModel": {
+                        "title": {"content": "Title"},
+                        "metadata": {
+                            "contentMetadataViewModel": {
+                                "metadataRows": []
+                            }
+                        }
+                    }
+                }
+            }
+        }])
+    }
+
+    fn progress_overlay(start_percent: serde_json::Value) -> serde_json::Value {
+        serde_json::json!({
+            "thumbnailBottomOverlayViewModel": {
+                "progressBar": {
+                    "thumbnailOverlayProgressBarViewModel": {"startPercent": start_percent}
+                }
+            }
+        })
+    }
+
+    fn badge_overlay(text: &str) -> serde_json::Value {
+        serde_json::json!({
+            "thumbnailOverlayBadgeViewModel": {
+                "thumbnailBadges": [{"thumbnailBadgeViewModel": {"text": text}}]
+            }
+        })
+    }
+
+    fn lockup_progress(overlays: serde_json::Value) -> Option<f32> {
+        match map_items(lockup_video(overlays)).remove(0) {
+            YouTubeItem::Video(v) => v.watch_progress,
+            _ => panic!("expected video"),
+        }
+    }
+
+    #[rstest]
+    #[case::int(serde_json::json!(42), 42.0)]
+    #[case::float(serde_json::json!(42.5), 42.5)]
+    #[case::zero(serde_json::json!(0), 0.0)]
+    #[case::full(serde_json::json!(100), 100.0)]
+    #[case::over(serde_json::json!(140), 100.0)]
+    #[case::negative(serde_json::json!(-3.5), 0.0)]
+    fn lockup_start_percent(#[case] value: serde_json::Value, #[case] expect: f32) {
+        let overlays = serde_json::json!([badge_overlay("12:34"), progress_overlay(value)]);
+        assert_eq!(lockup_progress(overlays), Some(expect));
+    }
+
+    #[test]
+    fn lockup_start_percent_keeps_duration() {
+        // The progress overlay may come before the badge overlay
+        let overlays = serde_json::json!([
+            progress_overlay(serde_json::json!(10)),
+            badge_overlay("12:34")
+        ]);
+        match map_items(lockup_video(overlays)).remove(0) {
+            YouTubeItem::Video(v) => {
+                assert_eq!(v.watch_progress, Some(10.0));
+                assert_eq!(v.duration, Some(754));
+            }
+            _ => panic!("expected video"),
+        }
+    }
+
+    #[rstest]
+    #[case::no_overlays(serde_json::json!([]))]
+    #[case::badge_only(serde_json::json!([badge_overlay("12:34")]))]
+    #[case::no_start_percent(serde_json::json!([{
+        "thumbnailBottomOverlayViewModel": {
+            "progressBar": {"thumbnailOverlayProgressBarViewModel": {}}
+        }
+    }]))]
+    #[case::no_progress_bar(serde_json::json!([{"thumbnailBottomOverlayViewModel": {}}]))]
+    #[case::invalid_value(serde_json::json!([progress_overlay(serde_json::json!("abc"))]))]
+    fn lockup_start_percent_absent(#[case] overlays: serde_json::Value) {
+        assert_eq!(lockup_progress(overlays), None);
+    }
+
+    fn video_renderer(overlays: serde_json::Value) -> serde_json::Value {
+        serde_json::json!([{
+            "videoRenderer": {
+                "videoId": "ZZZZZZZZZZZ",
+                "thumbnail": {"thumbnails": [{"url": "https://i.ytimg.com/vi/ZZZZZZZZZZZ/hq.jpg", "width": 480, "height": 270}]},
+                "title": {"runs": [{"text": "Title"}]},
+                "thumbnailOverlays": overlays
+            }
+        }])
+    }
+
+    #[rstest]
+    #[case::int(serde_json::json!(10), Some(10.0))]
+    #[case::float(serde_json::json!(33.5), Some(33.5))]
+    #[case::over(serde_json::json!(250), Some(100.0))]
+    fn video_renderer_percent_watched(
+        #[case] value: serde_json::Value,
+        #[case] expect: Option<f32>,
+    ) {
+        let overlays = serde_json::json!([
+            {"thumbnailOverlayResumePlaybackRenderer": {"percentDurationWatched": value}},
+            {"thumbnailOverlayTimeStatusRenderer": {"text": {"simpleText": "1:30"}, "style": "DEFAULT"}}
+        ]);
+        match map_items(video_renderer(overlays)).remove(0) {
+            YouTubeItem::Video(v) => {
+                assert_eq!(v.watch_progress, expect);
+                // Time overlay parsing must keep working next to the resume overlay
+                assert_eq!(v.duration, Some(90));
+            }
+            _ => panic!("expected video"),
+        }
+    }
+
+    #[test]
+    fn video_renderer_percent_watched_absent() {
+        let overlays = serde_json::json!([
+            {"thumbnailOverlayTimeStatusRenderer": {"text": {"simpleText": "1:30"}, "style": "DEFAULT"}},
+            {"thumbnailOverlayToggleButtonRenderer": {"isToggled": false}}
+        ]);
+        match map_items(video_renderer(overlays)).remove(0) {
+            YouTubeItem::Video(v) => {
+                assert_eq!(v.watch_progress, None);
+                assert_eq!(v.duration, Some(90));
+            }
+            _ => panic!("expected video"),
+        }
     }
 }

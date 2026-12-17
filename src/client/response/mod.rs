@@ -64,7 +64,7 @@ use serde::{
     de::{IgnoredAny, Visitor},
     Deserialize,
 };
-use serde_with::{serde_as, DisplayFromStr, VecSkipError};
+use serde_with::{serde_as, DefaultOnError, DisplayFromStr, VecSkipError};
 
 use crate::error::ExtractionError;
 use crate::serializer::text::{AttributedText, Text, TextComponent};
@@ -708,8 +708,56 @@ pub(crate) struct ImageViewOl {
 
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
-pub(crate) struct ImageViewOverlay {
-    pub thumbnail_overlay_badge_view_model: ThumbnailOverlayBadgeViewModel,
+pub(crate) enum ImageViewOverlay {
+    ThumbnailOverlayBadgeViewModel(ThumbnailOverlayBadgeViewModel),
+    ThumbnailBottomOverlayViewModel(ThumbnailBottomOverlayViewModel),
+}
+
+impl ImageViewOl {
+    /// Get the first thumbnail badge (e.g. video duration or playlist item count)
+    pub fn first_badge(&self) -> Option<&ThumbnailBadges> {
+        self.overlays.iter().find_map(|ol| match ol {
+            ImageViewOverlay::ThumbnailOverlayBadgeViewModel(badge) => {
+                badge.thumbnail_badges.first()
+            }
+            _ => None,
+        })
+    }
+
+    /// Get the percentage of the video watched by the user (0-100)
+    ///
+    /// Only present for authenticated requests.
+    pub fn watch_progress(&self) -> Option<f32> {
+        self.overlays.iter().find_map(|ol| match ol {
+            ImageViewOverlay::ThumbnailBottomOverlayViewModel(bottom) => bottom
+                .progress_bar
+                .as_ref()
+                .and_then(|pb| pb.thumbnail_overlay_progress_bar_view_model.start_percent),
+            _ => None,
+        })
+    }
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct ThumbnailBottomOverlayViewModel {
+    pub progress_bar: Option<ThumbnailProgressBar>,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct ThumbnailProgressBar {
+    pub thumbnail_overlay_progress_bar_view_model: ThumbnailOverlayProgressBarViewModel,
+}
+
+#[serde_as]
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub(crate) struct ThumbnailOverlayProgressBarViewModel {
+    /// Percentage of the video watched by the user (integer or float)
+    #[serde(default)]
+    #[serde_as(as = "DefaultOnError")]
+    pub start_percent: Option<f32>,
 }
 
 #[serde_as]
