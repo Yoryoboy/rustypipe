@@ -1060,6 +1060,30 @@ mod tests {
         })
     }
 
+    /// Shape seen in live authenticated history responses (2026-12): the duration badge
+    /// is nested in the bottom overlay next to the progress bar
+    #[test]
+    fn lockup_bottom_overlay_badge_duration() {
+        let overlays = serde_json::json!([{
+            "thumbnailBottomOverlayViewModel": {
+                "progressBar": {
+                    "thumbnailOverlayProgressBarViewModel": {"startPercent": 32}
+                },
+                "badges": [{"thumbnailBadgeViewModel": {
+                    "text": "2:05:32",
+                    "badgeStyle": "THUMBNAIL_OVERLAY_BADGE_STYLE_DEFAULT"
+                }}]
+            }
+        }]);
+        match map_items(lockup_video(overlays)).remove(0) {
+            YouTubeItem::Video(v) => {
+                assert_eq!(v.duration, Some(7532));
+                assert_eq!(v.watch_progress, Some(32.0));
+            }
+            _ => panic!("expected video"),
+        }
+    }
+
     fn lockup_progress(overlays: serde_json::Value) -> Option<f32> {
         match map_items(lockup_video(overlays)).remove(0) {
             YouTubeItem::Video(v) => v.watch_progress,

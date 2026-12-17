@@ -722,6 +722,12 @@ impl ImageViewOl {
             }
             _ => None,
         })
+        .or_else(|| {
+            self.overlays.iter().find_map(|ol| match ol {
+                ImageViewOverlay::ThumbnailBottomOverlayViewModel(bottom) => bottom.badges.first(),
+                _ => None,
+            })
+        })
     }
 
     /// Get the percentage of the video watched by the user (0-100)
@@ -738,10 +744,15 @@ impl ImageViewOl {
     }
 }
 
+#[serde_as]
 #[derive(Debug, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub(crate) struct ThumbnailBottomOverlayViewModel {
     pub progress_bar: Option<ThumbnailProgressBar>,
+    /// Badges (e.g. video duration), used by newer lockups instead of a separate badge overlay
+    #[serde(default)]
+    #[serde_as(as = "VecSkipError<_>")]
+    pub badges: Vec<ThumbnailBadges>,
 }
 
 #[derive(Debug, Deserialize)]
