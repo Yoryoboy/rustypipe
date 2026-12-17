@@ -35,6 +35,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts #jam https://doobydobap.com/recipe/hongsi_jam Instagram @doobydobap Join my discord!"),
     )),
     Video(VideoItem(
@@ -67,6 +68,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts #fruit #mukbang Instagram @doobydobap Join my discord! https://discord.gg/doobyverse www.doobydobap.com for\u{a0}..."),
     )),
     Video(VideoItem(
@@ -104,6 +106,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("So many questions I wasn\'t able to answer, but if you comment below I\'ll try and answer every single one of them!!!! A little bit of\u{a0}..."),
     )),
     Video(VideoItem(
@@ -136,6 +139,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Ingredients: ** Citrus Filling** 1 cup mandarin juice or any orange-y citrus in season! 6 eggs 1 1/2 cup sugar ⅓ cup flour zest of 1\u{a0}..."),
     )),
     Video(VideoItem(
@@ -173,6 +177,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Sesame Granola Recipe 2 cups old-fashioned instant oats 2 cups mixture of seeds / nuts of your choice (I used ½ cup each of\u{a0}..."),
     )),
     Video(VideoItem(
@@ -210,6 +215,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Tomato Beef Curry 1 packet Japanese Curry Roux 250g thinly sliced beef 2 large onions 2 tbsp butter 2 tbsp neutral oil 1 can\u{a0}..."),
     )),
     Video(VideoItem(
@@ -247,6 +253,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Stekki-Don (for two, or for one very hungry person) 500g Ribeye 1 tsp Kosher salt 2 tbsp unsalted butter Sauce 4 tbsp light soy\u{a0}..."),
     )),
     Video(VideoItem(
@@ -279,6 +286,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts Instagram @doobydobap Join my discord! https://discord.gg/doobyverse www.doobydobap.com for recipes & stories."),
     )),
     Video(VideoItem(
@@ -311,6 +319,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts #icecream Instagram @doobydobap Join my discord! https://discord.gg/doobyverse www.doobydobap.com for recipes\u{a0}..."),
     )),
     Video(VideoItem(
@@ -343,6 +352,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("mcdonalds #michelin #fastfood Instagram @doobydobap Join my discord! https://discord.gg/doobyverse\u{a0}..."),
     )),
     Video(VideoItem(
@@ -375,6 +385,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts ASMR version on my Instagram @doobydobap Join my discord! https://discord.gg/doobyverse www.doobydobap.com\u{a0}..."),
     )),
     Video(VideoItem(
@@ -412,6 +423,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Stay on for bloopers! Vlog coming on Tuesday!! Location   의천각 Uicheongag 수정구 신흥동 6907번지 성남시 경기도 KR\u{a0}..."),
     )),
     Video(VideoItem(
@@ -444,6 +456,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts another deal breaker: people who like chocolate chip banana bread over regular-- you heard me Recipe: Wet: 3 very ripe\u{a0}..."),
     )),
     Video(VideoItem(
@@ -476,6 +489,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts Recipe on my website at www.doobydobap.com/recipe."),
     )),
     Video(VideoItem(
@@ -513,6 +527,7 @@ Paginator(
       is_live: false,
       is_short: false,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("Ingredients for jjaglee 1 cup pork belly 1 cup fermented kimchi ½ onion 1 leek 1 firm tofu 1.5 tbsp gochujang 2 tbsp coarse\u{a0}..."),
     )),
     Video(VideoItem(
@@ -545,6 +560,7 @@ Paginator(
       is_live: false,
       is_short: true,
       is_upcoming: false,
+      watch_progress: None,
       short_description: Some("shorts #japanese #curry Tomato Beef Curry 1 packet Japanese Curry Roux 250g thinly sliced beef 2 large onions 2 tbsp butter 2\u{a0}..."),
     )),
   ],

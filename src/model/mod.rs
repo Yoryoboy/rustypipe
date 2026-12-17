@@ -927,7 +927,7 @@ pub enum YouTubeItem {
 }
 
 /// YouTube video list item (from search results, recommendations, playlists)
-#[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
+#[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
 #[non_exhaustive]
 pub struct VideoItem {
     /// Unique YouTube video ID
@@ -961,9 +961,18 @@ pub struct VideoItem {
     pub is_short: bool,
     /// Is the video announced, but not released yet (YouTube Premiere)?
     pub is_upcoming: bool,
+    /// Percentage of the video the user has watched (0-100)
+    ///
+    /// Only available for authenticated requests (history, subscription feed,
+    /// playlists...). [`None`] if YouTube did not send it.
+    pub watch_progress: Option<f32>,
     /// Abbreviated video description
     pub short_description: Option<String>,
 }
+
+// `watch_progress` is always finite (non-finite values are discarded when mapping),
+// so equality is reflexive.
+impl Eq for VideoItem {}
 
 /// YouTube channel list item (from search results)
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]

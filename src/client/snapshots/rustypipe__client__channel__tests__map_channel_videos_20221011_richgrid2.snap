@@ -134,6 +134,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Talking about the history of electricity and physics with Kathy Joseph from Kathey Loves Physics, and her new book:\nThe Lightning Tamers: True Stories of the Dreamers and Schemers Who Harnessed..."),
       ),
       VideoItem(
@@ -175,6 +176,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("My home takes 120W phantom standby power. Let\'s do a complete audit and see what is consuming the most power, and how it can be reduced.\n\nHow bad product design kills the environment: https://www.y..."),
       ),
       VideoItem(
@@ -216,6 +218,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("A very cool bit of electronics failure mode analysis that you missed at the 2022 Tesla AI Day presentation. And it\'s got nothing to do with the Optimus Tesla Bot!\n\nA look at how ceramic capacitor..."),
       ),
       VideoItem(
@@ -257,6 +260,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Teardown of the new Rigol HDO4000 12bit ultra low noise oscilloscope\n\nPSU teardown: https://www.youtube.com/watch?v=muMjiao5i0k\n\nForum: https://www.eevblog.com/forum/testgear/rigol-hdo1000-and-hdo4..."),
       ),
       VideoItem(
@@ -298,6 +302,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Running through the numbers to see if home battery storage is viable on my home. \nAnd comparing Tesla Powerwall, Enphase IQ Battery, BYD LVS, and Greenbank battery pricing.\n\nAll my solar videos:..."),
       ),
       VideoItem(
@@ -339,6 +344,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Rigol\'s new HDO4000 Series ultra low noise 12bit oscilloscope with Centaur chipset.\nUnboxing, first impression, and noise measurements.\n\nAC RMS noise measurement: https://www.youtube.com/watch?v=G8..."),
       ),
       VideoItem(
@@ -380,6 +386,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Four reasons why autonomous pizza delivery robots will FAIL.\nAnd nope, they won\'t save the environment either.\nBut maybe I\'m wrong?\nMagna are trialing a pizza delivery robot in Manhatten.\n..."),
       ),
       VideoItem(
@@ -421,6 +428,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Automatic AC transfer switches are pretty cool devices. A look at what they do, a practical demo, teardown, and then reverse engineering to explain how it does it with a direct one-to-one schematic..."),
       ),
       VideoItem(
@@ -462,6 +470,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Teardown of the EcoFlow Delta Pro 3.6kWh portable/home LiFePO4 battery solar inverter/generator.\nBack in the old EEVblog garage!\n\nTeardown photos: https://www.eevblog.com/2022/09/08/eevblog-1499-ec..."),
       ),
       VideoItem(
@@ -503,6 +512,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("The Transpod FluxJet is Hyperloop based on the \"New physics\" of \"Veillance Flux\"!\nAnd plasma arc power transfer!\n$550M to create a reduced pressure Fluxjet link from Calgary to Edmonton in..."),
       ),
       VideoItem(
@@ -544,6 +554,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Answering the question of why Tektronix and the other top tier manufactuer\'s oscilloscopes are so expensive? Why don\'t they just make a low cost scope?\nHere is a list of 16 reasons, can you..."),
       ),
       VideoItem(
@@ -585,6 +596,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("RIP this Fluke 3000 wireless multimeter. Thanks Energizer for the alkaline battery leakage!\n\nPART 2 Repair: https://www.youtube.com/watch?v=qmcSEJehqZM\n\nEnergizer battery leakage in liquid..."),
       ),
       VideoItem(
@@ -626,6 +638,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Meet 13yo Josh, the winner of the Jaycar $5 scope, and designer of Framework laptop boards!\nhttps://lectronz.com/products/uart-expansion-card\nHis Patreon: https://www.patreon.com/i2clabs\nMore..."),
       ),
       VideoItem(
@@ -667,6 +680,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Reuters attacks Odysee for hosting conspiracy and violent content and gets OWNED, LOL.\nLet\'s actually take look to see if that\'s the case. SPOILER: It\'s not, Odysee is fantastic.\nWatch an an..."),
       ),
       VideoItem(
@@ -708,6 +722,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Yes, wireless power is BACK! And this time they are targetting gaming rigs.\nQuaze want to power gaming rigs up to 500W with 15MHz resonant RF wireless desktop power. Let\'s take a look! How..."),
       ),
       VideoItem(
@@ -749,6 +764,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("FIVE different easy methods to crack into a cheap Sandleford safe found in the dumpster, WITHOUT using physical force. Including a bonus 6th method that doesn\'t work on this one.\nDon\'t buy..."),
       ),
       VideoItem(
@@ -790,6 +806,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Powering up the Banshee ultrasonic leak detector LED display to see how the display is multiplexed turned out to be very interesting!\nWith special guest debugger, Sagan, who invents a new industry..."),
       ),
       VideoItem(
@@ -831,6 +848,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("The $5 Hantek oscilloscope is repaired, and I\'m giving it away to a youngster in Australia.\n\nIf you want the scope, enter here:\nhttps://www.eevblog.com/forum/contests/giveaway-(oz-only)-hantek-osci..."),
       ),
       VideoItem(
@@ -872,6 +890,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Part 1 reverse engineering the interface on the LED display of the Banshee Ultrasonic gas leak detector to make a MacGyver type countdown timer THING (for demonetisation purposes).\nThis will..."),
       ),
       VideoItem(
@@ -913,6 +932,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Insane Jaycar dumpster relocation sale!\n\nSupport the EEVblog on:\nPatreon: http://www.patreon.com/eevblog\nOdysee: https://odysee.com/@eevblog:7\nWeb Site: http://www.eevblog.com\nEEVblog2: http://www...."),
       ),
       VideoItem(
@@ -954,6 +974,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Teardown of a bizarre looking Banshee 343 Ultrasonic Gas Leak Detector\n\nThumbs up this video and pinned comment if you want to see a countdown timer refit project!\n\nDatasheet: https://www.instrumar..."),
       ),
       VideoItem(
@@ -995,6 +1016,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Dave tries Jeri Ellsworth\'s Tilt Five augmented reality AR glasses for the first time!\nUnboxing, first reaction, and a bit of a first user review.\n\n00:00 - Tilt Five AR Kickstarter Glasses..."),
       ),
       VideoItem(
@@ -1036,6 +1058,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("How much power do Enphase and other solar micro inverters draw at night time when switched off? It\'s actually a very interesting question involving real and apparent/reactive power, the system..."),
       ),
       VideoItem(
@@ -1077,6 +1100,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("You might think you know how film capacitors fail and degrade in capacitance over time - self-healing due to surges, right? WRONG!\nCapacitor expert and AVX Fellow Ron Demcko confirms what\'s..."),
       ),
       VideoItem(
@@ -1118,6 +1142,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("WTF are these random mash content spam space/science/tech Youtube channels? Are they auto-generated AI bots?\nThese channels get over 1M views a day!\nhttps://www.youtube.com/channel/UC2jAc3ifBNVT03i..."),
       ),
       VideoItem(
@@ -1159,6 +1184,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("RIP The old EEVblog garage lab.\nA slightly extended tour of the old lab: https://odysee.com/@eevblog:7/2021-06-11-Old-Lab-Tour:2\nSecret feature of the EEVblog lab bench: https://www.youtube.com/wat..."),
       ),
       VideoItem(
@@ -1200,6 +1226,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("The failed PedalCell CadenceX Bike Generator from the previous mailbag video is tested, torn down, analysed, hilrariously laughed at, and dodgily repaired.\nhttps://pedalcell.com/\n\n00:00 - Failed..."),
       ),
       VideoItem(
@@ -1241,6 +1268,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Extended version of the Mailbag 1483 teardown of the Kaba Mas X-09 High Security Electronic Lock Teardown\n\nSupport the EEVblog on:\nPatreon: http://www.patreon.com/eevblog\nOdysee: https://odysee.com..."),
       ),
       VideoItem(
@@ -1282,6 +1310,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("Bumper Mailbag!\n\nForum: https://www.eevblog.com/forum/blog/eevblog-1483-holy-mailbag-bomb-batman/\n\nSPOILERS:\n00:00 - Contact Harald Covid Bluetooth Tracing \n04:24 - Kaba Mas X09 High Security..."),
       ),
       VideoItem(
@@ -1323,6 +1352,7 @@ Channel(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: Some("A follow up to the previous video on repairing the heater.\nA viewer asked how the capacitor diode rectifier gave a 24V output. The key is in the zener regulator, so this vidoe looks at how..."),
       ),
     ],

@@ -136,6 +136,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -173,6 +174,7 @@ VideoDetails(
         is_live: true,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -210,6 +212,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -247,6 +250,7 @@ VideoDetails(
         is_live: true,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -284,6 +288,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -321,6 +326,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -358,6 +364,7 @@ VideoDetails(
         is_live: true,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -395,6 +402,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -432,6 +440,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -469,6 +478,7 @@ VideoDetails(
         is_live: true,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -506,6 +516,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -543,6 +554,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -580,6 +592,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -617,6 +630,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -654,6 +668,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -691,6 +706,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -728,6 +744,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -765,6 +782,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -802,6 +820,7 @@ VideoDetails(
         is_live: false,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
       VideoItem(
@@ -839,6 +858,7 @@ VideoDetails(
         is_live: true,
         is_short: false,
         is_upcoming: false,
+        watch_progress: None,
         short_description: None,
       ),
     ],
