@@ -780,7 +780,7 @@ VideoDetails(
       VideoItem(
         id: "Se2rVKlFYZM",
         name: "Outer Wilds OST beats to study/relax to 🪐 (Full Soundtrack Edition)",
-        duration: None,
+        duration: Some(8542),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/Se2rVKlFYZM/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLC8cWMN_ViwvAJve1Nz6xsYYm5L_A&usqp=CBQ",
@@ -806,7 +806,7 @@ VideoDetails(
       VideoItem(
         id: "ipBcyRJ4k4g",
         name: "The Legend of Zelda but it\'s lofi beats (parts 1 & 2)",
-        duration: None,
+        duration: Some(3726),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/ipBcyRJ4k4g/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCep3LGpOBNGF8CqUXFYwJ_Uxie_g&usqp=CBQ",
@@ -832,7 +832,7 @@ VideoDetails(
       VideoItem(
         id: "hi87-ewkY-w",
         name: "OUTER WILDS PIANO ALBUM COVER",
-        duration: None,
+        duration: Some(3241),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/hi87-ewkY-w/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLC2VuyrDRCeCYfZjioAfbMlorg0CA&usqp=CBQ",
@@ -884,7 +884,7 @@ VideoDetails(
       VideoItem(
         id: "X35xhAvx8Dw",
         name: "never forget — flying to C418 minecraft music",
-        duration: None,
+        duration: Some(7201),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/X35xhAvx8Dw/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCvhk58kjrIl_9H69Bc_5jOFJzW_w&usqp=CBQ",
@@ -910,7 +910,7 @@ VideoDetails(
       VideoItem(
         id: "tn80RiPe0s8",
         name: "Retro Japanese Town Ambience 🏮 Lofi Hip Hop Beats for Study & Chill",
-        duration: None,
+        duration: Some(10869),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/tn80RiPe0s8/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAhqUDPJpV9pd6txR8MiFziB9XtYQ&usqp=CBQ",
@@ -936,7 +936,7 @@ VideoDetails(
       VideoItem(
         id: "JPyaFR7poL4",
         name: "Outer Wilds Soundtrack (Andrew Prahlow)",
-        duration: None,
+        duration: Some(4378),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/JPyaFR7poL4/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARh_IEIoJTAP&rs=AOn4CLAeaONH_0b_de_Eg9BKmXTJ97sIgw",
@@ -962,7 +962,7 @@ VideoDetails(
       VideoItem(
         id: "oCaOSz13h_o",
         name: "Zelda & Chill Trilogy",
-        duration: None,
+        duration: Some(7199),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/oCaOSz13h_o/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDeMX24k_ovLpUX6tYTupnc0FLyqQ&usqp=CBQ",
@@ -988,7 +988,7 @@ VideoDetails(
       VideoItem(
         id: "nAAPX2o4HSo",
         name: "PROJECT HAIL MARY | The Petrova Line ( 1 Hour of Ambient Project Hail Mary Soundtrack Music)",
-        duration: None,
+        duration: Some(3604),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/nAAPX2o4HSo/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBRe4fMiivVafNdxVDDC-LTfs7g5A&usqp=CBQ",
@@ -1014,7 +1014,7 @@ VideoDetails(
       VideoItem(
         id: "qCqf7D2WpFE",
         name: "Hollow Knight but it\'s lofi beats | No AI",
-        duration: None,
+        duration: Some(3600),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/qCqf7D2WpFE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLCoRiWXCg423xZvmjdDdhE7971ZkQ&usqp=CBQ",
@@ -1040,7 +1040,7 @@ VideoDetails(
       VideoItem(
         id: "Wqkadqsz87U",
         name: "Outer Wilds - Album Covers",
-        duration: None,
+        duration: Some(2721),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/Wqkadqsz87U/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLA4JCySnj820F4r6cyiSBw1nmKYnQ&usqp=CBQ",
@@ -1066,7 +1066,7 @@ VideoDetails(
       VideoItem(
         id: "m5MW06O5Lhc",
         name: "Outer Wilds Covers ::)",
-        duration: None,
+        duration: Some(4471),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/m5MW06O5Lhc/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARg2ICYofzAP&rs=AOn4CLB0gUFpXEGlZ1x97EOHqE4S-GsgLw",
@@ -1092,7 +1092,7 @@ VideoDetails(
       VideoItem(
         id: "sWtEYPva4A0",
         name: "Relaxing Zelda Music with Campfire Ambience",
-        duration: None,
+        duration: Some(6606),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/sWtEYPva4A0/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDJS2uf4aYaMxiUlptg0EW4DoA6CQ&usqp=CBQ",
@@ -1118,7 +1118,7 @@ VideoDetails(
       VideoItem(
         id: "A7vMrjsBMTI",
         name: "Lofi Undertale - Beats To Stay Determined To",
-        duration: None,
+        duration: Some(4403),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/A7vMrjsBMTI/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBZIg2vXFBt-0_oajsxeZe6g-Ly-w&usqp=CBQ",
@@ -1144,7 +1144,7 @@ VideoDetails(
       VideoItem(
         id: "xLo-BrCh7JQ",
         name: "Soothing Minecraft - Relaxing Farm Morning",
-        duration: None,
+        duration: Some(3600),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/xLo-BrCh7JQ/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBnP-3nCTSXSorcSEWMpJQEZsMiSQ&usqp=CBQ",
@@ -1170,7 +1170,7 @@ VideoDetails(
       VideoItem(
         id: "mDZf-fjBxz4",
         name: "Outer Wilds OST - Travelers (All Instruments Join) [1 Hour]",
-        duration: None,
+        duration: Some(3632),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/mDZf-fjBxz4/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBSfd2pI4UtcCfG4w5JEorAXNq1uw",
@@ -1196,7 +1196,7 @@ VideoDetails(
       VideoItem(
         id: "eEZF9iIv5XM",
         name: "MedievaLo-Fi | Lofi Beats for the Medieval Knight you always wanted to be 👑",
-        duration: None,
+        duration: Some(5713),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/eEZF9iIv5XM/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLBAIqROPhcdtEnnBSAga5lNeyHE4Q&usqp=CBQ",
@@ -1222,7 +1222,7 @@ VideoDetails(
       VideoItem(
         id: "lEW0YTORA5E",
         name: "Study with Me in Hollow Knight | Knight\'s Studies | 25/5 Pomodoro Timer [2hr] [2K]",
-        duration: None,
+        duration: Some(7020),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/lEW0YTORA5E/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLAGrqMkO0YUc_-cqG8U7r4EvJkF4w&usqp=CBQ",
@@ -1248,7 +1248,7 @@ VideoDetails(
       VideoItem(
         id: "-RkMnFkMAF4",
         name: "JSOLO - BEYOND THE OUTER WILDS",
-        duration: None,
+        duration: Some(3340),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/-RkMnFkMAF4/hqdefault.jpg?sqp=-oaymwE8CKgBEF5IWvKriqkDLwgBFQAAAAAYASUAAMhCPQCAokN4AfABAfgB_gmAAtAFigIMCAAQARh_IDwoMTAP&rs=AOn4CLAcxuK2aviP9mCps2eB-MririDIpA",
@@ -1274,7 +1274,7 @@ VideoDetails(
       VideoItem(
         id: "cuDzX5jIcAE",
         name: "harry potter lofi – beats to chill/practice magic to✨",
-        duration: None,
+        duration: Some(7231),
         thumbnail: [
           Thumbnail(
             url: "https://i.ytimg.com/vi/cuDzX5jIcAE/hqdefault.jpg?sqp=-oaymwEiCKgBEF5IWvKriqkDFQgBFQAAAAAYASUAAMhCPQCAokN4AQ==&rs=AOn4CLDsM6g7Mfc0YGAOD-W5_GiLla9aQQ&usqp=CBQ",
